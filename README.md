@@ -1,4 +1,4 @@
-# 🧠 Local RAG System - Production Ready Document Q&A Platform
+# 🧠 RAG System - Production Ready Document Q&A Platform
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.104+-green.svg)](https://fastapi.tiangolo.com/)
